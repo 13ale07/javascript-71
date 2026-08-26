@@ -1,43 +1,27 @@
 /**
- * loops 
- * son estructuras de control 
- * Nos permiter repetir n cantidad de veces un bloque de código {}
+ * Do While
+ * !El bucle do while siempre se ejecuta por lo menos una vez 
+ * al ejecutar primero y luego evaluar te permite tener una ejecución garantiza 
+ * resulta util para contraseñas 
  * 
- * ? Tenemos 3 grandes loops
- * ? While 
- * ? Do While 
- * ? For
+ * !necesita un contador externo
+ * !no debemos actualizar dicho contador
+ * 
  */
 
-/** 
- * While 
- * Es loop que se ejecuta mientras una condicion sea verdadera 
- * En cuanto esta condicion se vuelve falsa para 
- * !importante 
- * ! Necesita un contador externo o una forma de parar
- * ! No olvidar actualizar el contador 
- * ! Puedes generar un bucle infinito
- */
-// 1: Contador 
-let counter = 0;
-
-// 2. Iniciamos el bucle 
-while(counter <= 100){
+let counter = 0 ;
+do{
     console.log(counter);
-    counter = counter +6;
-}
+    //operador de suma y asignación 
+    counter += 20;
+} while (counter <= 100);
+counter = 1;
 
-/**
- * 
- */
-counter = 0;
-
-while(counter < 200){
-    if (counter % 2 == 0 ) {
-    console.log(`El número ${counter} es par`);
+do {
+    if(counter %2 == 0){
+        console.log (`El número ${counter} es par`);
     } else {
         console.log(`El número ${counter} es impar`);
     }
-    // operador de incremento suma 1 a el valor de la variable
-    counter ++;
-}
+    counter++; 
+} while (counter < 200)
