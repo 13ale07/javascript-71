@@ -1,76 +1,83 @@
-// Condicionales 
-/** 
- * Los condicionales son unas serie de condicionespar que algo suceda
- * 
- * En programación para el manejo de estas condiciones tenemos:
- * 
- * !El boque if else 
- * ?bloque if preguta por una condición, en caso de que esta condición sea verdadera ejecuta un bloque de código. 
- * else maneja la ejecución de código en caso negativo 
- * 
- * !if 
- * ?si se cumple la condición el código avanza si no, termina 
- * 
- * !Convertir de texto a número
- * 
- * !Else if 
- * nos permite evaluar infitito numero de condiciones 
- * siempre tiene que ir asociado a un if 
- * 
- * 
- */
-
-const bithDate = prompt ("¿En qué año naciste?");
-let birthDateMinus2026 =2026 - Number(bithDate); 
-console.log("Tienes " + birthDateMinus2026 + " años")
-
-
 /**
- * todo Operadores Lógicos
- * Nos sirven pra hacer operaciones cuyo resultado es verdadero o falso 
- * ? == es el símbolo de igualdad en programación
- 
- * !Mayor que >
- * 2 > 1 == Verdadero
- * 1 > 2 == Falso 
- * 0 > 0 == falso 
- * 
- * !Menor que >
- * 2 < 1 == Falso 
- * 3 < 5 == Verdadero 
- * 2 < 2 == Falso 
- * 
- *!Igua a ==
- 2 == 2 == Verdadero 
- 3 ==1 == Falso 
-* !Mayor o igual que >=
- 2 >= 2 == Verdadero 
- 2 >= 1 == Veradadero 
- 2 >= 3 == Falso 
+Switch
+*Es una estructura de control ondicional 
+*n Pero a diferencia del if no se basa en valores de verdad o de falso 
+* Si no que se basa en opciones 
+* ?nos permite tener multiples opciones 
+* ?y con base en la opción seleccionada ejecutar un bloque de código 
+* ? tiene una respuesta por default, por si la opción ingresada no esta en la lista 
+* ? se divide en casos 
+* ?cada caso lleva su bloque de códigos y debe llevar la finalizar 
+* ? la palabra break 
+* 
+* Nota: 
+* Expresiones en programasion son todo aquello que genera un valor 
+* ejemplos: una suma, una variable, usar una función, texto, numero
+*  DEclaraciones (statements): no genera valor y por lo general son estructuras de control o bucles 
+*  Ejemplos: el if, switch, for, while 
+*/
 
- *!Menor o igual que <= 
- 4 <= 4 == Verdadero 
- 4 <= 5 == Verdadero 
- 7 <= 5 == Falso
-
- *! Diferente de !=
- 5 != 4 == Verdadero 
- 5 != 5 == Falso 
- 99 !=  100 == Verdadero 
- 
- *!Negación (not) !
- !verdadero == Falso 
- !Falso == Verdadero
- !(4 <= 4)
- 
- */
-
-
-if (birthDateMinus2026 >= 18) {alert ("bienvenido eres mayor de edad")
-} else{alert("Aún no puedes pasar, vuelve cuando tengas 18")};
-
-if (birthDateMinus2026 >= 18) {alert ("bienvenido eres mayor de edad")
-} else if (birthDateMinus2026 <= 3){"Eres un bebé"}
-else  (birthDateMinus2026 >=6) {
-"Estas en la escuela"};
-
+// let month = prompt("Escribe el mes que te gustaría ver"); 
+//switch (month){
+    //case  "Enero":
+      //  alert ("El mes de enero es el primer mes del año");
+      //  break;
+       // case  "Febrero":
+       // alert (`El mes ${month} es el segundo mes del año`);
+       // break; 
+       // case "Marzo":
+        //alert (`El mes ${month} es el tercer mes del año`);
+      //  break;
+       // case "Abril":
+       // case "Marzo":
+           // console.log("Abril y Marzo");
+           // break;
+         //   default:
+               // alert("El mes seleccionado no aplica");
+//}
+let capital = prompt(`Selecciona uno de los siguientes países
+    1. Canada
+    2. USA 
+    3. Mexico 
+    4. Belice
+    5. Bahamas
+    6. Barbados
+    7. Guatemala
+    8. Honduras
+    9. Nicaragua
+    10. Panamá
+    `)
+    switch (capital) {
+        case "Canada":
+            alert(`La capital de ${capital} es Ottawa`);
+            break;
+        case "USA":
+            alert(`La capital de ${capital} es Washington D.C.`);
+            break;
+        case "Mexico":
+            alert(`La capital de ${capital} es CDMX`);
+            break;
+        case "Belice": 
+        alert(`La capital de ${capital} es Belmopán`);
+            break;
+        case "Bahamas":
+            alert(`La capital de ${capital} es Nasáu`);
+            break;
+        case "Barbados":
+            alert(`La capital de ${capital} es Bridgetown`);
+            break;
+        case "Guatemala":
+            alert(`La capital de ${capital} es Ciudad de Guatemala`);
+            break;
+        case "Honduras":
+            alert(`La capital de ${capital} es Tegucigalpa`);
+            break;
+        case "Nicaragua":
+            alert(`La capital de ${capital} es Managua`);
+            break;
+        case "Panama":
+            alert(`La capital de ${capital} es Ciudad de Panama`);
+            break;
+        
+            
+    }
