@@ -80,4 +80,4 @@ let capital = prompt(`Selecciona uno de los siguientes países
             break;
         
             
-    }
+    }   

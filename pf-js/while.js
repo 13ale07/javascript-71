@@ -12,7 +12,7 @@
 /** 
  * While 
  * Es loop que se ejecuta mientras una condicion sea verdadera 
- * En cuanto esta condicion se vuelve falsa para 
+ * En cuanto esta condicion se vuelve falsa se detiene
  * !importante 
  * ! Necesita un contador externo o una forma de parar
  * ! No olvidar actualizar el contador 
@@ -28,7 +28,11 @@ while(counter <= 100){
 }
 
 /**
- * 
+ * % operador módulo 
+ * regresa el residuo de una división
+ * ejemplo
+ * 5%2=1
+ * 6%2=0 
  */
 counter = 0;
 
